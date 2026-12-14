@@ -1,5 +1,9 @@
 # Retail Inventory Analysis with Microsoft Excel
 
+## Dashboard Preview
+
+![Retail Inventory Analysis Dashboard](images/retail-inventory-dashboard-full.png)
+
 ## 1. Project Overview
 
 This project analyzes retail inventory data using Microsoft Excel. It
